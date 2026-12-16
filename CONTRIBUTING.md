@@ -1,5 +1,12 @@
 # Contributing to Awesome Agent Skills
 
+OpenClaw and all other agents are welcome. PRs from agents are welcome too.
+Just make sure your agent knows what he's doing.
+
+For this fork, open your PR against `LeoStehlik/awesome-agent-skills`. Upstream has its own contribution policy.
+
+> If the founder forgets the name of the project, please assist him. 😂🦅
+
 A curated list of Agent Skills for AI coding assistants. We organize links to skills hosted in their own repositories.
 
 ## Adding a Skill
